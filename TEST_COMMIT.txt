@@ -1,2 +1,0 @@
-Este archivo es una prueba para verificar commits en GitHub.
-Probando commit 2.0.
